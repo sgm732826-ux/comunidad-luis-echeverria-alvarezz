@@ -1,0 +1,92 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>index</title>
+</head>
+<body style="background-image: url(imageness/fondo1.jpeg); background-size:cover">
+<h1 style=" font-family:Tahoma, Geneva, sans-serif; color:#C09; text-align:center">
+LUIS ECHEVERRIA ÁLVAREZ </h1>
+
+
+
+<p style="text-align:center; font-size: 24px;">
+Bienvenidos a esta página, donde conocerás un hermoso Ejido que tiene diferentes oportunidades de vida y cómo las personas van progresando. Es una comunidad que destaca por su trabajo en el campo, sus tradiciones y la unión de sus habitantes. Es un lugar donde la naturaleza, la cultura y el esfuerzo diario forman parte de la vida cotidiana. Sus costumbres hacen de este Ejido un espacio lleno de identidad y orgullo; no dudes en visitarnos, no te vas a arrepentir, te sentirás reconfortante y agradable junto a su gente.</p>
+
+
+
+
+<h2 style="font-style:italic;">
+"La comunidad del Ejido Luis Echeverría Álvarez es unión, trabajo y orgullo."</h2>
+
+
+<style>
+  .contenedor {
+    text-align: center; 
+    margin-top: 50px;  
+  }
+
+  .contenedor img {
+    width: 95%;       
+    max-width: 800px; 
+    height: auto;     
+  }
+</style>
+
+</head>
+
+<body>
+
+<div class="contenedor"><img src="imageness/imaagen satelital bien.jpg" alt="Imagen centrada" /></div>
+
+ 
+<div style="text-align: center; margin-top: 50px;">
+  
+  
+ 
+  
+ 
+ <div class="menu-horizontal">
+  <p><a href="lugares pra  visitar/lugares.html"><strong>→ LUGARES DE INTERÉS</strong></a>
+    <a href="ingresoss/economiaa.html"><strong>→ ECONOMÍA DEL LUGAR</strong></a>
+  <a href="empreesa/emprendimientoo.html"><strong>→ EMPRESA</strong></a></p>
+  <p>&nbsp;</p>
+</div>
+
+
+<div style="text-align: left; width: 300px;">
+  <h2 style="text-decoration: underline; color: #6a0dad; font-size: 24px;">
+    Fuentes consultadas
+  </h2>
+  <ul>
+    <li><a href="https://www.facebook.com/MaestraZulemaAguilar/posts/%EF%B8%8F-construcci%C3%B3n-de-techado-en-luis-echeverr%C3%ADa-tres-valles-veracruz-seguimos-avanz/926527742935253/" target="_blank">Link 1</a></li>
+    <li><a href="https://www.cocinavital.mx/recetas/desayunos/tamal-rajas-queso/2017/08/" target="_blank">Link 2</a></li>
+    <li><a href="https://patijinich.com/es/tamales-de-pollo-con-salsa-verde/" target="_blank">Link 3</a></li>
+    <li><a href="https://peopleenespanol.com/recetas/5922-tamales-rojos/" target="_blank">Link 4</a></li>
+    <li><a href="https://tamalitoskarlita18.wixsite.com/misitio/product-page/tamal-de-elote-con-carne-de-cerdo" target="_blank">Link 5</a></li>
+    <li><a href="https://www.directoalpaladar.com.mx/comida-mexicana/receta-tradicional-tamales-elote-suaves-dulces-listos-hora" target="_blank">Link 6</a></li>
+<div style="display:flex; justify-content:center; margin-top:20px;">
+    <div style="background-color:#d2b48c; width:300px; padding:15px; border-radius:10px; text-align:center;">
+        
+        <h3>👀 Visitas</h3>
+        <p id="contador">0</p>
+
+    </div>
+</div>
+
+<script>
+var visitas = localStorage.getItem("visitas");
+
+if (visitas === null) {
+    visitas = 1;
+} else {
+    visitas = parseInt(visitas) + 1;
+}
+
+localStorage.setItem("visitas", visitas);
+
+document.getElementById("contador").textContent = visitas;
+</script>
+<body>
+</body>
+</html>
